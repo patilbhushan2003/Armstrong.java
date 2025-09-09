@@ -1,0 +1,2 @@
+# Armstrong.java
+for demo
